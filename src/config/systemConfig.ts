@@ -7,11 +7,11 @@ export const GAME_CONFIG = Object.freeze({
   APP_NAME: 'WIZARDING LEGACY',
   PHASE_NAME: 'Giai đoạn 2 — World Engine & AI Resilience Core',
   API_PROVIDER: 'google_gemini' as const,
-  API_MODEL: 'gemini-2.5-flash',
+  API_MODEL: 'gemini-3.8-flash',
   API_ENDPOINT:
-    'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',
   API_STREAM_ENDPOINT:
-    'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:streamGenerateContent?alt=sse',
+    'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse',
   STORAGE_KEY: 'wizarding_legacy_api_key',
   PLAYER_ID_STORAGE_KEY: 'wizarding_legacy_active_player_id',
   DATA_NAMESPACE_PREFIX: 'wizarding_legacy_data:',
