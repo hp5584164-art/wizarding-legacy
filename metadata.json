@@ -1,0 +1,6 @@
+{
+  "name": "Wizarding Legacy - Cổng Kết Nối Phép Thuật",
+  "description": "Giai đoạn 1: Cổng kết nối Gemini API Key theo mô hình BYOK cho trò chơi nhập vai thế giới phép thuật Wizarding Legacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
