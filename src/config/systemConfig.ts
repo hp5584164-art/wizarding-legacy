@@ -20,7 +20,7 @@ export const GAME_CONFIG = Object.freeze({
   GOOGLE_AI_STUDIO_RATE_LIMIT_URL: 'https://aistudio.google.com/rate-limit',
 
   TIMEOUTS: Object.freeze({
-    CONNECTION_TEST_MS: 20000,
+    CONNECTION_TEST_MS: 45000,
     STANDARD_AI_MS: 60000,
     COMPLEX_AI_MS: 90000,
   }),
